@@ -63,22 +63,17 @@ const workImages = {
         "workExamples/IMG_1325.png",
         "workExamples/IMG_3225.jpeg",
         "workExamples/IMG_3219.jpeg",
-        "workExamples/IMG_3225.jpeg",
         "workExamples/IMG_3181.jpeg",
     ],
     other: [
-        "workExamples/IMG_1329.png",
         "workExamples/IMG_1330.png",
         "workExamples/IMG_0000.jpeg",
-        "workExamples/IMG_0991.jpeg",
         "workExamples/IMG_1322.png",
         "workExamples/IMG_1323.png",
         "workExamples/IMG_1324.png",
         "workExamples/IMG_1325.png",
         "workExamples/IMG_3225.jpeg",
         "workExamples/IMG_3219.jpeg",
-        "workExamples/IMG_3225.jpeg",
-        "workExamples/IMG_3181.jpeg",
     ],
 };
 
