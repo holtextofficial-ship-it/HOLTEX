@@ -18,6 +18,18 @@ const workImages = {
         "workExamples/IMG_1310.png",
         "workExamples/IMG_5404.png",
         "workExamples/IMG_5405.png",
+        "workExamples/IMG_7805 (2).jpg",
+        "workExamples/IMG_7953 (2).jpg",
+        "workExamples/IMG_7954 (2).jpg",
+        "workExamples/IMG_7214 (2).jpg",
+        "workExamples/IMG_7216 (2).jpg",
+        "workExamples/IMG_7695 (2).jpg",
+        "workExamples/IMG_7697 (2).jpg",
+        "workExamples/IMG_7699 (2).jpg",
+        "workExamples/IMG_7700 (2).jpg",
+        "workExamples/IMG_7702 (2).jpg",
+        "workExamples/IMG_7736 (2).jpg",
+        "workExamples/IMG_7744 (2).jpg",
     ],
     tables: [
         "workExamples/IMG_1331.png",
@@ -32,6 +44,8 @@ const workImages = {
         "workExamples/IMG_3183.jpeg",
         "workExamples/IMG_3186.jpeg",
         "workExamples/IMG_3189.jpeg",
+        "workExamples/IMG_8170 (2).jpg",
+        "workExamples/IMG_7539 (2).jpg",
     ],
     chairs: [
         "workExamples/IMG_1245.jpeg",
@@ -51,6 +65,7 @@ const workImages = {
         "workExamples/IMG_6268.jpeg",
         "workExamples/IMG_6269.jpeg",
         "workExamples/IMG_6271.jpeg",
+        "workExamples/IMG_7707 (2).jpg",
     ],
     shelves: [
         "workExamples/IMG_1329.png",
@@ -64,6 +79,12 @@ const workImages = {
         "workExamples/IMG_3225.jpeg",
         "workExamples/IMG_3219.jpeg",
         "workExamples/IMG_3181.jpeg",
+        "workExamples/IMG_8175 (2).jpg",
+        "workExamples/IMG_8191 (2).jpg",
+        "workExamples/IMG_7533 (2).jpg",
+        "workExamples/IMG_7534 (2).jpg",
+        "workExamples/IMG_7541 (2).jpg",
+        "workExamples/IMG_7773 (2).jpg",
     ],
     other: [
         "workExamples/IMG_1330.png",
@@ -74,6 +95,11 @@ const workImages = {
         "workExamples/IMG_1325.png",
         "workExamples/IMG_3225.jpeg",
         "workExamples/IMG_3219.jpeg",
+        "workExamples/IMG_7865 (2).jpg",
+        "workExamples/IMG_7927 (2).jpg",
+        "workExamples/IMG_7931 (2).jpg",
+        "workExamples/IMG_8186 (2).jpg",
+        
     ],
 };
 
